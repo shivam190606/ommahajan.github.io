@@ -1,0 +1,220 @@
+/* Om Mahajan — Simple Dark Portfolio */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0d0d0d;
+  color: #e5e5e5;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+a {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.1rem 2rem;
+  border-bottom: 1px solid #222;
+  position: sticky;
+  top: 0;
+  background: #0d0d0d;
+  z-index: 10;
+}
+
+.nav-name {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #fff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #888;
+  font-size: 0.88rem;
+}
+
+.nav-links a:hover {
+  color: #e5e5e5;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  padding: 4rem 2rem 3rem;
+  max-width: 640px;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.hero .role {
+  color: #888;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  color: #aaa;
+  font-size: 0.95rem;
+  max-width: 480px;
+}
+
+/* SECTIONS */
+section {
+  padding: 2.5rem 2rem;
+  border-top: 1px solid #1f1f1f;
+}
+
+h2 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #555;
+  margin-bottom: 1.25rem;
+}
+
+/* SKILLS */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill {
+  background: #1a1a1a;
+  color: #ccc;
+  font-size: 0.82rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 4px;
+  border: 1px solid #2a2a2a;
+}
+
+/* PROJECTS */
+.proj {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.proj:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.proj h3 {
+  font-size: 0.98rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: #fff;
+}
+
+.proj p {
+  color: #888;
+  font-size: 0.88rem;
+  margin-bottom: 0.5rem;
+}
+
+.proj-tags {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.proj-tags span {
+  font-size: 0.75rem;
+  color: #777;
+  background: #181818;
+  border: 1px solid #2a2a2a;
+  padding: 0.15rem 0.5rem;
+  border-radius: 3px;
+}
+
+/* INTERESTS */
+.int-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.int-list li {
+  list-style: none;
+  color: #aaa;
+  font-size: 0.92rem;
+  padding-left: 0.75rem;
+  border-left: 2px solid #60a5fa;
+}
+
+/* CONTACT */
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact-links a {
+  font-size: 0.92rem;
+  color: #60a5fa;
+}
+
+/* FOOTER */
+footer {
+  padding: 1.5rem 2rem;
+  border-top: 1px solid #1f1f1f;
+  font-size: 0.8rem;
+  color: #444;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    gap: 1rem;
+  }
+
+  .hero {
+    padding: 2.5rem 1.25rem 2rem;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  section {
+    padding: 2rem 1.25rem;
+  }
+
+  footer {
+    padding: 1.25rem;
+  }
+}
